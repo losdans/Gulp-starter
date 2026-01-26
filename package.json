@@ -10,7 +10,7 @@
     "babel-preset-env": "^1.7.0",
     "eslint-config-prettier": "^3.6.0",
     "eslint-plugin-prettier": "^3.0.1",
-    "gulp": "^3.9.1",
+    "gulp": "^5.0.1",
     "gulp-babel": "^7.0.1",
     "gulp-eslint": "^5.0.0",
     "prettier": "^1.16.1",
